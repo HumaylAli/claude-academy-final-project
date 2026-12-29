@@ -2,7 +2,7 @@ FINAL PROJECT SUBMISSION PACKAGE
 From AI Foundations to Enterprise Agentic Deployment:
 A 14-Course Claude Academy Applied Learning and Capstone Implementation Study (AtlasStudyHub)
 
-Student: Humail Ali (Student ID: [Student ID Number])
+Student: Humail Ali 
 Instructor: Seda Karateke
 Institution: Istanbul Atlas University
 Date: December 2026
