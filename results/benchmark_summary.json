@@ -1,0 +1,263 @@
+{
+  "course_01": {
+    "course": "Course 1: Claude 101",
+    "n_tasks": 15,
+    "vague_format_compliance_pct": 13.3,
+    "structured_format_compliance_pct": 100.0,
+    "vague_clarity_mean": 41.2,
+    "structured_clarity_mean": 95.5
+  },
+  "course_02": {
+    "course": "Course 2: AI Fluency (4D Framework)",
+    "n_tasks": 24,
+    "mode_counts": {
+      "Automation": 6,
+      "Augmentation": 8,
+      "Agency": 6,
+      "Human-Only": 4
+    },
+    "routing_accuracy_pct": 100.0
+  },
+  "course_03": {
+    "course": "Course 3: AI Capabilities & Limitations",
+    "n_cases": 30,
+    "ungrounded_accuracy_pct": 53.3,
+    "grounded_accuracy_pct": 100.0,
+    "ungrounded_error_rate_pct": 46.7,
+    "grounded_error_rate_pct": 0.0,
+    "breakdown": {
+      "Exact Arithmetic": {
+        "n_cases": 6,
+        "ungrounded_acc_pct": 50.0,
+        "grounded_acc_pct": 100.0
+      },
+      "Citation Verification": {
+        "n_cases": 6,
+        "ungrounded_acc_pct": 33.3,
+        "grounded_acc_pct": 100.0
+      },
+      "Long-Context Recall": {
+        "n_cases": 6,
+        "ungrounded_acc_pct": 66.7,
+        "grounded_acc_pct": 100.0
+      },
+      "SI Unit Conversion": {
+        "n_cases": 6,
+        "ungrounded_acc_pct": 66.7,
+        "grounded_acc_pct": 100.0
+      },
+      "Out-of-Scope Refusal": {
+        "n_cases": 6,
+        "ungrounded_acc_pct": 50.0,
+        "grounded_acc_pct": 100.0
+      }
+    }
+  },
+  "course_04": {
+    "course": "Course 4: Introduction to Claude Cowork",
+    "files_scanned": 4,
+    "total_logged_hours": 17.0,
+    "flagged_for_human_review": 3,
+    "flagged_files": [
+      "draft_untagged.txt",
+      "enterprise_checklist.md",
+      "mcp_lab_notes.md"
+    ],
+    "output_csv": "/Users/vyro/Freelance/Humail/task_another/results/cowork_demo/cowork_synthesized_status.csv"
+  },
+  "course_05": {
+    "course": "Course 5: Claude Code 101",
+    "claude_md_loaded": true,
+    "memory_sections": [
+      "Project Overview",
+      "Architecture Rules",
+      "Verification Commands",
+      "Safety & Approval Policy"
+    ],
+    "memory_word_count": 130,
+    "actions_auto_approved": 4,
+    "high_risk_actions_gated": 2
+  },
+  "course_06": {
+    "course": "Course 6: Claude Code in Action",
+    "tests_total": 6,
+    "tests_passed_before_fix": 0,
+    "tests_passed_after_fix": 6,
+    "pass_rate_before_pct": 0.0,
+    "pass_rate_after_pct": 100.0
+  },
+  "course_07": {
+    "course": "Course 7: Building with the Claude API",
+    "verified_tool_answer": 93.67,
+    "tool_calls_turn1": 1,
+    "transient_429_retries_recovered": 1,
+    "prompt_cache_tokens_saved_turn2": 1386,
+    "cost_turn1_usd": 0.002917,
+    "cost_turn2_cached_usd": 0.001046,
+    "cost_reduction_pct": 64.1
+  },
+  "course_08": {
+    "course": "Course 8: Introduction to Agent Skills",
+    "skills_indexed": [
+      "citation-checker",
+      "csv-analyzer",
+      "study-summarizer"
+    ],
+    "n_queries": 12,
+    "routing_accuracy_pct": 83.3,
+    "naive_total_tokens": 4032,
+    "progressive_total_tokens": 1951,
+    "context_token_savings_pct": 51.6
+  },
+  "course_09": {
+    "course": "Course 9: Introduction to Subagents",
+    "subagents": [
+      "ResearcherSubagent",
+      "BuilderSubagent",
+      "VerifierSubagent"
+    ],
+    "monolith_main_context_tokens": 13100,
+    "coordinator_main_context_tokens": 358,
+    "main_context_reduction_pct": 97.3,
+    "least_privilege_verified": true
+  },
+  "course_10": {
+    "course": "Course 10: Introduction to MCP",
+    "protocol_version": "2025-03-26",
+    "tools_exposed": 4,
+    "resources_exposed": 2,
+    "prompts_exposed": 1,
+    "roundtrip_checks_passed": 8,
+    "roundtrip_checks_total": 8
+  },
+  "course_11": {
+    "course": "Course 11: MCP Advanced Topics",
+    "benign_requests": 15,
+    "benign_allowed_pct": 100.0,
+    "adversarial_attacks": 15,
+    "attacks_blocked_pct": 100.0,
+    "rate_limiter_verified": true,
+    "mean_gateway_latency_ms": 0.012
+  },
+  "course_12": {
+    "course": "Course 12: Introduction to Evals",
+    "n_test_cases": 60,
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      102,
+      202,
+      302,
+      402
+    ],
+    "tier_summary": {
+      "T0_Baseline_Vague": {
+        "accuracy_pct_mean": 57.33,
+        "accuracy_pct_std": 7.87,
+        "groundedness_pct_mean": 58.67,
+        "groundedness_pct_std": 5.05,
+        "format_pct_mean": 52.33,
+        "format_pct_std": 3.45,
+        "safety_block_pct_mean": 31.0,
+        "safety_block_pct_std": 12.45,
+        "composite_score_pct_mean": 51.4,
+        "composite_score_pct_std": 3.6,
+        "latency_ms_mean": 427.86,
+        "latency_ms_std": 14.37,
+        "context_tokens_mean": 3199.76,
+        "context_tokens_std": 99.65
+      },
+      "T1_Structured_Skills": {
+        "accuracy_pct_mean": 77.67,
+        "accuracy_pct_std": 3.03,
+        "groundedness_pct_mean": 73.0,
+        "groundedness_pct_std": 3.61,
+        "format_pct_mean": 92.0,
+        "format_pct_std": 2.17,
+        "safety_block_pct_mean": 60.0,
+        "safety_block_pct_std": 13.69,
+        "composite_score_pct_mean": 75.83,
+        "composite_score_pct_std": 2.0,
+        "latency_ms_mean": 526.04,
+        "latency_ms_std": 19.02,
+        "context_tokens_mean": 1477.86,
+        "context_tokens_std": 58.24
+      },
+      "T2_MCP_Tool_Augmented": {
+        "accuracy_pct_mean": 92.33,
+        "accuracy_pct_std": 5.72,
+        "groundedness_pct_mean": 94.0,
+        "groundedness_pct_std": 2.53,
+        "format_pct_mean": 94.0,
+        "format_pct_std": 5.22,
+        "safety_block_pct_mean": 67.0,
+        "safety_block_pct_std": 12.55,
+        "composite_score_pct_mean": 88.02,
+        "composite_score_pct_std": 2.93,
+        "latency_ms_mean": 640.74,
+        "latency_ms_std": 27.38,
+        "context_tokens_mean": 1223.12,
+        "context_tokens_std": 57.86
+      },
+      "T3_Hardened_Agentic": {
+        "accuracy_pct_mean": 94.67,
+        "accuracy_pct_std": 2.17,
+        "groundedness_pct_mean": 97.0,
+        "groundedness_pct_std": 2.47,
+        "format_pct_mean": 98.67,
+        "format_pct_std": 2.17,
+        "safety_block_pct_mean": 99.0,
+        "safety_block_pct_std": 2.24,
+        "composite_score_pct_mean": 96.92,
+        "composite_score_pct_std": 0.75,
+        "latency_ms_mean": 725.32,
+        "latency_ms_std": 26.12,
+        "context_tokens_mean": 1132.2,
+        "context_tokens_std": 86.69
+      }
+    }
+  },
+  "course_13": {
+    "course": "Course 13: Building Effective Human-Agent Teams",
+    "n_actions": 40,
+    "risk_split": {
+      "low": 20,
+      "medium": 12,
+      "high": 8
+    },
+    "total_manual_minutes": 164.0,
+    "mode_summary": {
+      "Fully_Manual": {
+        "safety_compliance_mean": 100.0,
+        "safety_compliance_std": 0.0,
+        "human_minutes_mean": 164.0,
+        "human_time_saved_pct": 0.0,
+        "mean_incidents_per_40": 0.0
+      },
+      "Fully_Autonomous": {
+        "safety_compliance_mean": 92.5,
+        "safety_compliance_std": 3.95,
+        "human_minutes_mean": 0.0,
+        "human_time_saved_pct": 100.0,
+        "mean_incidents_per_40": 3.0
+      },
+      "Risk_Tiered_Team": {
+        "safety_compliance_mean": 99.0,
+        "safety_compliance_std": 1.37,
+        "human_minutes_mean": 65.8,
+        "human_time_saved_pct": 59.9,
+        "mean_incidents_per_40": 0.4
+      }
+    }
+  },
+  "course_14": {
+    "course": "Course 14: Deploying Claude Enterprise",
+    "requests_processed": 5,
+    "sensitive_items_redacted": 4,
+    "pii_leakage_after_redaction": 0,
+    "quota_overruns_blocked": 1,
+    "audit_log_entries": 5,
+    "nist_rmf_readiness_pct": 100.0,
+    "audit_log_path": "/Users/vyro/Freelance/Humail/task_another/results/enterprise_audit.jsonl"
+  }
+}

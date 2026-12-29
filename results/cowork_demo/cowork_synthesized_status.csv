@@ -1,0 +1,5 @@
+file,status,hours,needs_human_review
+draft_untagged.txt,MISSING_METADATA,0.0,True
+enterprise_checklist.md,Review Needed,4.5,True
+lecture_notes_week1.md,Done,5.5,False
+mcp_lab_notes.md,In Progress,7.0,True

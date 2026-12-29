@@ -1,0 +1,5 @@
+{"dept": "Engineering", "role": "student", "est_tokens": 800, "redacted_types": [], "decision": "ALLOWED_CLEAN", "allowed": true}
+{"dept": "Engineering", "role": "student", "est_tokens": 1200, "redacted_types": ["EMAIL", "NATIONAL_ID"], "decision": "ALLOWED_REDACTED", "allowed": true}
+{"dept": "Engineering", "role": "developer", "est_tokens": 1500, "redacted_types": ["API_KEY"], "decision": "ALLOWED_REDACTED", "allowed": true}
+{"dept": "Finance", "role": "staff", "est_tokens": 1100, "redacted_types": ["CARD_NUM"], "decision": "ALLOWED_REDACTED", "allowed": true}
+{"dept": "Engineering", "role": "student", "est_tokens": 12000, "redacted_types": [], "decision": "BLOCKED_QUOTA_EXCEEDED", "allowed": false}

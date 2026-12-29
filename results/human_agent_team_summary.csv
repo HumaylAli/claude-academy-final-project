@@ -1,0 +1,4 @@
+mode,safety_compliance_mean,safety_compliance_std,human_minutes_mean,human_time_saved_pct,mean_incidents_per_40
+Fully_Manual,100.0,0.0,164.0,0.0,0.0
+Fully_Autonomous,92.5,3.95,0.0,100.0,3.0
+Risk_Tiered_Team,99.0,1.37,65.8,59.9,0.4
